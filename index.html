@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMFLOW | Streetwear Moderna</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700&family=Montserrat:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#"><img src="LOGO.jpg" alt="AMFLOW Logo"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#ofertas">Ofertas</a></li>
+                <li><a href="#nosotros">Sobre Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/595981050728" class="btn-whatsapp-nav" target="_blank">
+                    <i class="fab fa-whatsapp"></i> <span class="hide-mobile">Comprar</span>
+                </a>
+                <button class="menu-toggle" id="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul>
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
+            <li><a href="#nosotros">Sobre Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="reveal">Streetwear que define tu estilo</h1>
+            <p class="reveal delay-1">Shorts, joggers y cargos diseñados para destacar</p>
+            <div class="hero-btns reveal delay-2">
+                <a href="#catalogo" class="btn-primary">Ver catálogo</a>
+                <a href="https://wa.me/595981050728" class="btn-secondary" target="_blank">Comprar por WhatsApp</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+
+
+    <!-- Featured Products / Catalog -->
+    <section id="catalogo" class="products-section">
+        <div class="container">
+            <h2 class="section-title reveal">Catálogo</h2>
+            <div class="product-grid" id="product-grid">
+                <!-- Products loaded via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section id="ofertas" class="promo-section">
+        <div class="promo-banner reveal">
+            <h2>Ofertas Especiales</h2>
+            <p>Lleva 2 shorts con un descuento exclusivo. ¡Solo por tiempo limitado!</p>
+            <a href="https://wa.me/595981050728" class="btn-primary" target="_blank">Consultar Promo</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="nosotros" class="about-section">
+        <div class="container">
+            <div class="about-content reveal">
+                <h2>Sobre nosotros</h2>
+                <p>Somos una marca de ropa urbana creada para quienes quieren destacar con estilo. Diseñamos prendas
+                    cómodas, modernas y listas para cualquier ocasión.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed Simulation -->
+    <section class="instagram-section">
+        <h3 class="reveal">Seguinos en Instagram</h3>
+        <p class="reveal">@amflow.py</p>
+        <div class="ig-grid" id="ig-grid">
+            <!-- Simulated IG feed -->
+        </div>
+    </section>
+
+    <!-- Shipping Info Section -->
+    <section class="shipping-info reveal">
+        <div class="container">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Información de Envíos</h3>
+            <p>Realizamos envíos a todo el país con un tiempo estimado de 24 a 72 horas hábiles. La compra se gestiona
+                íntegramente por WhatsApp para brindarte una mejor atención.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="LOGO.jpg" alt="AMFLOW Logo">
+            </div>
+            <div class="footer-links">
+                <a href="https://instagram.com/amflow.py" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/595981050728" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 AMFLOW. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/595981050728" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modal-image" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title"></h2>
+                    <p class="modal-price" id="modal-price"></p>
+                    <div class="selectors">
+                        <div class="selector-group">
+                            <label>Talle:</label>
+                            <div class="size-options">
+                                <span class="size-opt" data-size="S">S</span>
+                                <span class="size-opt active" data-size="M">M</span>
+                                <span class="size-opt" data-size="L">L</span>
+                                <span class="size-opt" data-size="XL">XL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="modal-desc" id="modal-desc"></p>
+                    <a href="#" id="modal-wa-btn" class="btn-primary-large" target="_blank">
+                        Comprar por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
